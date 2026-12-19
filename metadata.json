@@ -1,0 +1,6 @@
+{
+  "name": "Forensic Query",
+  "description": "Evidence-grounded forensic query workbench with strict verbatim citations, click-to-highlight source inspection, contradiction abstention, and evaluation suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
